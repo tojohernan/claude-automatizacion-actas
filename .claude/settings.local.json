@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \":*)",
+      "Bash(xxd \"docs/Acta de Gerencia - Traslado de Sede.doc\")",
+      "Bash(python3 -c \"import olefile; print\\(''''ok''''\\)\")",
+      "Bash(textutil -convert txt -stdout \"docs/Acta de Gerencia - Traslado de Sede.doc\")",
+      "Bash(textutil -convert docx -output \"/Users/tojohernan/nachi/docs/Acta de Gerencia - Traslado de Sede_modificada.docx\" \"/Users/tojohernan/nachi/docs/Acta de Gerencia - Traslado de Sede.doc\")"
+    ]
+  }
+}

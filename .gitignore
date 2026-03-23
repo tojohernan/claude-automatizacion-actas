@@ -1,0 +1,11 @@
+# Credenciales y tokens sensibles
+config/gmail/credentials.json
+config/gmail/token.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
